@@ -11,7 +11,7 @@ robots: noindex,nofollow
 > The contact information here is _only_ provided to comply with German law.
 > I cannot give individual support by email or other private channels due to sheer volume.
 
-## Information provided according to Sec. 5 German Telemedia Act (TMG):
+## Information provided according to Sec. 5 German Digitale-Dienste-Gesetz (DDG):
 
 ### Responsible for contents acc. to Sec. 55, para. 2 German Federal Broadcasting Agreement (RstV)
 
