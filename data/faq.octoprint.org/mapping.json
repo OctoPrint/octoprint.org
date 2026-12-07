@@ -54,5 +54,6 @@
   "firmware-heating-failed": "https://community.octoprint.org/t/55469#heating-failed",
   "firmware-probing-failed": "https://community.octoprint.org/t/55469#probing-failed",
   "gtt-unavailable": "https://community.octoprint.org/t/66368",
-  "restore-space": "https://community.octoprint.org/t/66465"
+  "restore-space": "https://community.octoprint.org/t/66465",
+  "system-events-shell": "https://community.octoprint.org/t/66601"
 }
