@@ -43,7 +43,7 @@ before just now packaging up OctoPrint 2.0.2. The change log shows you that it w
 > - [#5493](https://github.com/OctoPrint/OctoPrint/issues/5493): Fix a crash when a printer's file name doesn't contain a `/` while trying to detect a printer side dummy job for an unknown file. 
 > - [#5499](https://github.com/OctoPrint/OctoPrint/issues/5499): Fix a case matching issue causing printer files that the printer reports with upper case names couldn't be associated with a user created job (which due to a bug got created with the lower case version of a reported name).
 
-You can also take a look at the [changelog on GitHub](https://github.com/OctoPrint/OctoPrint/releases/tag/2.0.1).
+You can also take a look at the [changelog on GitHub](https://github.com/OctoPrint/OctoPrint/releases/tag/2.0.2).
 
 Like every single release (and release candidate) of OctoPrint ever since early 2016 this release was made possible only
 through continued financial support by people like you! 💕
